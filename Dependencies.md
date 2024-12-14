@@ -1,0 +1,2 @@
+- FastAPI
+- Google Cloud
